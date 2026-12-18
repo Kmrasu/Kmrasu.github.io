@@ -101,8 +101,8 @@ ul.limpia small{display:block;color:#7c8591;font-size:1rem}
 .chips{display:flex;flex-wrap:wrap;gap:8px}
 .chips span{padding:3px 13px;border:1px solid var(--borde);border-radius:8px;background:var(--panel);color:var(--acero);font-weight:600}
 .inventario{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;padding:14px;border:1px solid var(--borde);border-radius:14px;background:var(--panel)}
-.slot{position:relative;overflow:hidden;text-decoration:none;aspect-ratio:1.55;padding:14px;display:flex;flex-direction:column;justify-content:flex-end;border:1px solid #1d212b;border-radius:10px;background:linear-gradient(160deg,#12151c,#0a0b10);transition:border-color .15s,transform .18s}
-.slot:hover{border-color:var(--viva);transform:translateY(-4px)}
+.slot{position:relative;overflow:hidden;text-decoration:none;aspect-ratio:1.55;padding:14px;display:flex;flex-direction:column;justify-content:flex-end;border:1px solid transparent;border-radius:10px;background:linear-gradient(160deg,#12151c,#0a0b10) padding-box,var(--arco) border-box;transition:box-shadow .18s,transform .18s}
+.slot:hover{border-color:transparent;transform:translateY(-4px);box-shadow:0 0 16px rgba(122,92,255,.28),0 0 24px rgba(39,197,255,.14)}
 .slot img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transition:transform .4s}
 .slot:hover img{transform:scale(1.07)}
 .slot:has(img)::after{content:"";position:absolute;inset:0;background:linear-gradient(to top,rgba(5,6,11,.93) 6%,rgba(5,6,11,.15) 62%)}
@@ -111,8 +111,8 @@ ul.limpia small{display:block;color:#7c8591;font-size:1rem}
 .slot span{color:#7c8591;font-size:1rem;margin-top:4px}
 .nota{margin-top:14px;color:#7c8591}
 .redes{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:14px}
-.red{display:flex;align-items:center;gap:14px;padding:14px 16px;border:1px solid var(--borde);border-radius:14px;background:var(--panel);text-decoration:none;color:var(--hueso);transition:transform .18s,border-color .18s}
-a.red:hover{transform:translateY(-4px);border-color:var(--viva)}
+.red{display:flex;align-items:center;gap:14px;padding:14px 16px;border:1px solid transparent;border-radius:14px;background:var(--panel) padding-box,var(--arco) border-box;text-decoration:none;color:var(--hueso);transition:transform .18s,box-shadow .18s}
+a.red:hover{transform:translateY(-4px);border-color:transparent;box-shadow:0 0 16px rgba(122,92,255,.28),0 0 24px rgba(39,197,255,.14)}
 .red .ic{flex:none;width:52px;height:52px;border-radius:12px;display:grid;place-items:center;font:700 1.6rem var(--f);color:#fff}
 .red b{display:block;font-size:1.3rem;line-height:1.15}
 .red small{color:#8a93a0;font-size:1rem}
@@ -249,7 +249,7 @@ footer{padding:36px 0 48px;border-top:1px solid var(--borde);color:#6a7380;font-
 </div>
 </main>
 
-<footer><div class="wrap">José Gustavo Loyo Montiel. Hecho a mano con HTML, CSS y un poco de JavaScript. Imágenes de juegos: arte promocional oficial de sus respectivos dueños.</div></footer>
+<footer><div class="wrap">José Gustavo Loyo Montiel. Hecho a mano con HTML, CSS y un poco de JavaScript. Página hecha por mí, sin rastreadores ni anuncios. Imágenes de juegos: capturas y arte promocional oficial de sus respectivos dueños.</div></footer>
 
 <script>
 (function(){
