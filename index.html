@@ -117,9 +117,10 @@ ul.limpia small{display:block;color:#7c8591;font-size:1rem}
 .chips span{display:inline-flex;align-items:center;gap:7px;padding:3px 11px;border:1px solid var(--borde);border-radius:8px;background:var(--panel);color:var(--acero);font-weight:600}
 .chips img{display:block;width:24px;height:24px;flex:none;object-fit:contain;filter:drop-shadow(0 0 4px rgba(39,197,255,.2))}
 .chips img.logo-mono{filter:brightness(0) invert(1) drop-shadow(0 0 4px rgba(39,197,255,.25))}
-.inventario{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;padding:14px;border:1px solid var(--borde);border-radius:14px;background:var(--panel)}
-.slot{position:relative;overflow:hidden;text-decoration:none;aspect-ratio:1.55;padding:14px;display:flex;flex-direction:column;justify-content:flex-end;border:1px solid transparent;border-radius:10px;background:linear-gradient(160deg,#12151c,#0a0b10) padding-box,var(--arco) border-box;background-size:auto,280% 100%;animation:arco-borde-dos 7s linear infinite;transition:box-shadow .18s,transform .18s}
-.slot:hover{border-color:transparent;transform:translateY(-4px);box-shadow:0 0 16px rgba(122,92,255,.28),0 0 24px rgba(39,197,255,.14)}
+.inventario{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px;padding:14px;border:1px solid var(--borde);border-radius:14px;background:var(--panel)}
+.slot{--juego:#27c5ff;position:relative;overflow:hidden;text-decoration:none;aspect-ratio:1.55;padding:14px;display:flex;flex-direction:column;justify-content:flex-end;border:1px solid transparent;border-radius:10px;background:linear-gradient(160deg,color-mix(in srgb,var(--juego) 18%,#12151c),#0a0b10) padding-box,var(--juego) border-box;transition:border-color .18s,box-shadow .18s,transform .18s}
+.slot:hover,.slot:focus-visible,.slot:active{transform:translateY(-4px);box-shadow:0 0 18px color-mix(in srgb,var(--juego) 60%,transparent),0 0 28px color-mix(in srgb,var(--juego) 30%,transparent)}
+.slot.l4d2{--juego:#f05a28}.slot.minecraft{--juego:#62a83a}.slot.rdr2{--juego:#d82f32}.slot.dbd{--juego:#d11a33}.slot.balatro{--juego:#ed2946}.slot.re4{--juego:#3b93c5}.slot.fallout3{--juego:#d1a55a}.slot.newvegas{--juego:#c99d55}
 .slot img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transition:transform .4s}
 .slot:hover img{transform:scale(1.07)}
 .slot:has(img)::after{content:"";position:absolute;inset:0;background:linear-gradient(to top,rgba(5,6,11,.93) 6%,rgba(5,6,11,.15) 62%)}
@@ -281,14 +282,14 @@ footer{padding:36px 0 48px;border-top:1px solid var(--borde);color:#6a7380;font-
   <section id="juegos">
     <h2>Juegos</h2>
     <div class="inventario" role="list">
-      <a class="slot" role="listitem" href="https://store.steampowered.com/app/550" target="_blank" rel="noopener"><img src="https://cdn.cloudflare.steamstatic.com/steam/apps/550/header.jpg" alt="" loading="lazy" onerror="this.remove()"><b>Left 4 Dead 2</b><span>Cooperativo contra zombis</span></a>
-      <a class="slot" role="listitem" href="https://www.minecraft.net" target="_blank" rel="noopener"><b>Minecraft</b><span>Sandbox</span></a>
-      <a class="slot" role="listitem" href="https://store.steampowered.com/app/1174180" target="_blank" rel="noopener"><img src="https://cdn.cloudflare.steamstatic.com/steam/apps/1174180/header.jpg" alt="" loading="lazy" onerror="this.remove()"><b>Red Dead Redemption 2</b><span>Mundo abierto</span></a>
-      <a class="slot" role="listitem" href="https://store.steampowered.com/app/381210" target="_blank" rel="noopener"><img src="https://cdn.cloudflare.steamstatic.com/steam/apps/381210/header.jpg" alt="" loading="lazy" onerror="this.remove()"><b>Dead by Daylight</b><span>Terror asimétrico</span></a>
-      <a class="slot" role="listitem" href="https://store.steampowered.com/app/2379780" target="_blank" rel="noopener"><img src="https://cdn.cloudflare.steamstatic.com/steam/apps/2379780/header.jpg" alt="" loading="lazy" onerror="this.remove()"><b>Balatro</b><span>Roguelike de póker</span></a>
-      <a class="slot" role="listitem" href="https://store.steampowered.com/app/254700" target="_blank" rel="noopener"><img src="https://cdn.cloudflare.steamstatic.com/steam/apps/254700/header.jpg" alt="" loading="lazy" onerror="this.remove()"><b>Resident Evil 4 (2005)</b><span>Survival horror</span></a>
-      <a class="slot" role="listitem" href="https://store.steampowered.com/app/22300" target="_blank" rel="noopener"><img src="https://cdn.cloudflare.steamstatic.com/steam/apps/22300/header.jpg" alt="" loading="lazy" onerror="this.remove()"><b>Fallout 3</b><span>RPG postapocalíptico</span></a>
-      <a class="slot" role="listitem" href="https://store.steampowered.com/app/22380" target="_blank" rel="noopener"><img src="https://cdn.cloudflare.steamstatic.com/steam/apps/22380/header.jpg" alt="" loading="lazy" onerror="this.remove()"><b>Fallout: New Vegas</b><span>RPG postapocalíptico</span></a>
+      <a class="slot l4d2" role="listitem" href="https://store.steampowered.com/app/550" target="_blank" rel="noopener"><img src="https://cdn.cloudflare.steamstatic.com/steam/apps/550/header.jpg" alt="" loading="lazy" onerror="this.remove()"><b>Left 4 Dead 2</b><span>Cooperativo contra zombis</span></a>
+      <a class="slot minecraft" role="listitem" href="https://www.minecraft.net" target="_blank" rel="noopener"><b>Minecraft</b><span>Sandbox</span></a>
+      <a class="slot rdr2" role="listitem" href="https://store.steampowered.com/app/1174180" target="_blank" rel="noopener"><img src="https://cdn.cloudflare.steamstatic.com/steam/apps/1174180/header.jpg" alt="" loading="lazy" onerror="this.remove()"><b>Red Dead Redemption 2</b><span>Mundo abierto</span></a>
+      <a class="slot dbd" role="listitem" href="https://store.steampowered.com/app/381210" target="_blank" rel="noopener"><img src="https://cdn.cloudflare.steamstatic.com/steam/apps/381210/header.jpg" alt="" loading="lazy" onerror="this.remove()"><b>Dead by Daylight</b><span>Terror asimétrico</span></a>
+      <a class="slot balatro" role="listitem" href="https://store.steampowered.com/app/2379780" target="_blank" rel="noopener"><img src="https://cdn.cloudflare.steamstatic.com/steam/apps/2379780/header.jpg" alt="" loading="lazy" onerror="this.remove()"><b>Balatro</b><span>Roguelike de póker</span></a>
+      <a class="slot re4" role="listitem" href="https://store.steampowered.com/app/254700" target="_blank" rel="noopener"><img src="https://cdn.cloudflare.steamstatic.com/steam/apps/254700/header.jpg" alt="" loading="lazy" onerror="this.remove()"><b>Resident Evil 4 (2005)</b><span>Survival horror</span></a>
+      <a class="slot fallout3" role="listitem" href="https://store.steampowered.com/app/22300" target="_blank" rel="noopener"><img src="https://cdn.cloudflare.steamstatic.com/steam/apps/22300/header.jpg" alt="" loading="lazy" onerror="this.remove()"><b>Fallout 3</b><span>RPG postapocalíptico</span></a>
+      <a class="slot newvegas" role="listitem" href="https://store.steampowered.com/app/22380" target="_blank" rel="noopener"><img src="https://cdn.cloudflare.steamstatic.com/steam/apps/22380/header.jpg" alt="" loading="lazy" onerror="this.remove()"><b>Fallout: New Vegas</b><span>RPG postapocalíptico</span></a>
     </div>
     <p class="nota">Me encuentras jugando en Steam y Roblox. Los enlaces están abajo.</p>
   </section>
